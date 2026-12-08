@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-07T07:19:36+00:00",
+ "actualizado": "2026-12-08T07:02:08+00:00",
  "total": 929,
  "nuevos_cn": [],
  "resueltos_cn": [],
@@ -7398,9 +7398,9 @@
    "nombre": "METFORMINA SANDOZ 850 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 50 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2025-03-18",
-   "ffin": "2026-12-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "ffin": null
   },
   {
    "cn": "607264",
