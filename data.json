@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T07:02:08+00:00",
+ "actualizado": "2026-12-09T07:33:08+00:00",
  "total": 929,
  "nuevos_cn": [],
  "resueltos_cn": [],
@@ -513,9 +513,9 @@
    "nombre": "XENPOZYME 20 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
    "tipoProblemaSuministro": 10,
    "fini": "2026-11-26",
-   "ffin": "2026-12-08",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano"
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano",
+   "ffin": null
   },
   {
    "cn": "733101",
@@ -900,9 +900,9 @@
    "nombre": "ERELZI 50 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA, 4 jeringas precargadas de 1 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-19",
-   "ffin": "2026-12-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "ffin": null
   },
   {
    "cn": "714903",
@@ -6642,9 +6642,9 @@
    "nombre": "QUETIAPINA QUALIGEN FARMA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2025-10-22",
-   "ffin": "2026-12-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "ffin": null
   },
   {
    "cn": "699572",
