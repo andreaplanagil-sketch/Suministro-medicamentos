@@ -1,36 +1,8 @@
 {
- "actualizado": "2026-12-12T07:15:15+00:00",
+ "actualizado": "2026-12-13T07:46:46+00:00",
  "total": 954,
- "nuevos_cn": [
-  "650605",
-  "653101",
-  "658153",
-  "660926",
-  "661667",
-  "665906",
-  "695367",
-  "704876",
-  "707760",
-  "723959",
-  "724214",
-  "728790",
-  "731312",
-  "762446",
-  "763289",
-  "764767",
-  "769303",
-  "770359",
-  "770360"
- ],
- "resueltos_cn": [
-  "716737",
-  "718813",
-  "718818",
-  "721631",
-  "722449",
-  "758015",
-  "890533"
- ],
+ "nuevos_cn": [],
+ "resueltos_cn": [],
  "resultados": [
   {
    "cn": "964338",
@@ -1045,9 +1017,9 @@
    "nombre": "BINOCRIT, 10.000 UI/1 ml, SOLUCION INYECTABLE EN UNA JERINGA PRECARGADA, 6 jeringas precargadas de 1 ml con protector de seguridad para la aguja",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-25",
-   "ffin": "2026-12-12",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "731332",
