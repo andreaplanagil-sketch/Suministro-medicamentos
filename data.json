@@ -1,8 +1,10 @@
 {
- "actualizado": "2026-12-13T07:46:46+00:00",
- "total": 954,
+ "actualizado": "2026-12-14T07:59:16+00:00",
+ "total": 953,
  "nuevos_cn": [],
- "resueltos_cn": [],
+ "resueltos_cn": [
+  "725921"
+ ],
  "resultados": [
   {
    "cn": "964338",
@@ -801,9 +803,9 @@
    "nombre": "CARBOPLATINO HIKMA 10 MG/ML SOLUCION PARA PERFUSION EFG, 1 vial de 15 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-30",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "675296",
@@ -1674,9 +1676,9 @@
    "nombre": "DULOXETINA NORMON 30 MG CAPSULAS DURAS GASTRORRESISTENTES EFG, 28 capsulas (Al/Al-Poliamida-PVC)",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-15",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "653608",
@@ -1998,9 +2000,9 @@
    "nombre": "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG,20 frascos de 100 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-05",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "726523",
@@ -2273,15 +2275,6 @@
    "ffin": null
   },
   {
-   "cn": "725921",
-   "nombre": "AMOXICILINA/ACIDO CLAVULANICO PENSA PHARMA 875 MG/125 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 30 comprimidos ",
-   "tipoProblemaSuministro": 6,
-   "fini": "2026-10-29",
-   "ffin": "2027-10-29",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
-  },
-  {
    "cn": "765919",
    "nombre": "AXITINIB ACCORD 3 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
@@ -2484,9 +2477,9 @@
    "nombre": "PSICO SOMA GRAGEAS, 30 comprimidos",
    "tipoProblemaSuministro": 3,
    "fini": "2026-10-28",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
+   "ffin": null
   },
   {
    "cn": "811778",
@@ -2997,9 +2990,9 @@
    "nombre": "DAITAL 6 MG/0,4 MG COMPRIMIDOS DE LIBERACIÓN MODIFICADA EFG, 30 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-10-14",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "765467",
@@ -3114,18 +3107,18 @@
    "nombre": "PRAMIPEXOL NORMON 2,1 mg COMPRIMIDOS DE LIBERACION PROLONGADA  EFG , 30 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-08",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "766466",
    "nombre": "PREGABALINA NORMON 50 MG COMPRIMIDOS EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-08",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "695034",
@@ -3168,9 +3161,9 @@
    "nombre": "ZOFRAN  ZYDIS 8 mg LIOFILIZADO ORAL , 10 liofilizados",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-07",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "766452",
@@ -3231,9 +3224,9 @@
    "nombre": "PRAMIPEXOL NORMON 2,62 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG , 30 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-06",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "766907",
@@ -4590,9 +4583,9 @@
    "nombre": "LEVOFLOXACINO ALMUS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 14 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-07-21",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "831115",
@@ -4698,9 +4691,9 @@
    "nombre": "QUETIAPINA QUALIGEN FARMA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-07-14",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "731079",
@@ -4923,9 +4916,9 @@
    "nombre": "MERCROMINA FILM 20 MG/ML SOLUCIÓN CUTÁNEA, 1 frasco de 30 ml",
    "tipoProblemaSuministro": 11,
    "fini": "2026-07-05",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción.",
+   "ffin": null
   },
   {
    "cn": "684180",
@@ -5328,9 +5321,9 @@
    "nombre": "ENTECAVIR TEVA 1 MG COMPRIMIDOS RECUBIERTOS CON PELICULAS EFG, 30 comprimidos (Blister Al/OPA/PVC-Al)",
    "tipoProblemaSuministro": 5,
    "fini": "2026-06-02",
-   "ffin": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "766570",
