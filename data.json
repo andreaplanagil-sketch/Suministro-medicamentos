@@ -1,29 +1,205 @@
 {
- "actualizado": "2026-12-17T06:42:24+00:00",
- "total": 929,
- "nuevos_cn": [],
+ "actualizado": "2026-12-18T06:41:11+00:00",
+ "total": 944,
+ "nuevos_cn": [
+  "656144",
+  "660482",
+  "660515",
+  "660620",
+  "660707",
+  "685786",
+  "688832",
+  "693685",
+  "695598",
+  "703398",
+  "708968",
+  "714129",
+  "722322",
+  "726446",
+  "726570",
+  "729546",
+  "730662",
+  "731105",
+  "765928"
+ ],
  "resueltos_cn": [
-  "660946",
-  "703483",
-  "704910",
-  "704911",
-  "704913",
-  "714132",
-  "715371",
-  "716776",
-  "718816",
-  "718822",
-  "719103",
-  "719111",
-  "719119",
-  "728171",
-  "766106",
-  "768088",
-  "855296",
-  "913400",
-  "936799"
+  "723851",
+  "728902",
+  "750976",
+  "855288"
  ],
  "resultados": [
+  {
+   "cn": "685786",
+   "nombre": "DONEPEZILO NORMON 10 mg COMPRIMIDOS BUCODISPERSABLES EFG, 28 comprimidos",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-16",
+   "ffin": "2027-02-02",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "726570",
+   "nombre": "GADOVIST 1 mmol/ml SOLUCION INYECTABLE EN JERINGA PRECARGADA/ CARTUCHO PRECARGADO , 1 jeringa precargada de 5 ml",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-16",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
+  },
+  {
+   "cn": "731105",
+   "nombre": "GONASI KIT 5.000 UI POLVO Y DISOLVENTE PARA SOLUCIÓN INYECTABLE , 1 vial + 1 jeringa precargada con disolvente",
+   "tipoProblemaSuministro": 7,
+   "fini": "2026-12-16",
+   "ffin": "2026-12-21",
+   "activo": true,
+   "observ": "Se puede solicitar como medicamento extranjero."
+  },
+  {
+   "cn": "695598",
+   "nombre": "LEVOFLOXACINO VIATRIS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 14 comprimidos",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-16",
+   "ffin": "2027-01-17",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "656144",
+   "nombre": "PANTOPRAZOL PENSA 40 mg COMPRIMIDOS GASTRORRESISTENTES EFG, 14 comprimidos (FRASCO)",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-16",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
+  },
+  {
+   "cn": "708968",
+   "nombre": "PRIMOVIST 0,25 mmol/ml, SOLUCION INYECTABLE EN JERINGA PRECARGADA , 1 Jeringa precargada de plástico de 10 ml",
+   "tipoProblemaSuministro": 12,
+   "fini": "2026-12-16",
+   "ffin": "2027-02-25",
+   "activo": true,
+   "observ": "El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales"
+  },
+  {
+   "cn": "660515",
+   "nombre": "RETACRIT 6000 UI/0,6 ml SOLUCION INYECTABLE EN JERINGA PRECARGADA, 6 jeringas precargadas de 0,6 ml",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-16",
+   "ffin": "2027-02-07",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "730662",
+   "nombre": "TEICOPLANINA HIKMA 400 MG POLVO PARA SOLUCION INYECTABLE Y PARA PERFUSION O SOLUCION ORAL EFG, 1 vial",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-16",
+   "ffin": "2027-01-24",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "693685",
+   "nombre": "ATORVASTATINA VIATRIS 80 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos (OPA/Al/PVC/Al)",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-02-04",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "714129",
+   "nombre": "BINOCRIT, 4000 UI/0,4 ml, SOLUCION INYECTABLE EN UNA JERINGA PRECARGADA, 6 jeringas precargadas de 0,4 ml con protector de seguridad para la aguja",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-12",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "703398",
+   "nombre": "CILOSTAZOL VIATRIS 100 MG COMPRIMIDOS EFG, 56 comprimidos",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-07",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "726446",
+   "nombre": "FULPHILA 6 MG SOLUCION INYECTABLE EN JERINGA PRECARGADA, 1 jeringa precargada de 0,6 ml",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-24",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "660482",
+   "nombre": "HEMOAL POMADA RECTAL, 1 tubo de 50 g",
+   "tipoProblemaSuministro": 11,
+   "fini": "2026-12-15",
+   "ffin": "2026-12-22",
+   "activo": true,
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
+  },
+  {
+   "cn": "765928",
+   "nombre": "MEKTOVI 45 MG COMPRIMIDOS RECUBIERTOS CON PELICULA, 28 comprimidos",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-02-11",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "729546",
+   "nombre": "METHOFILL PEN 7,5 MG/0,15 ML SOLUCION INYECTABLE EN PLUMA PRECARGADA EFG, 4 plumas precargadas",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-29",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "660620",
+   "nombre": "QUETIAPINA VIATRIS 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 60 comprimidos",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-28",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "722322",
+   "nombre": "SUNITINIB TEVA 12,5 MG CAPSULAS DURAS EFG, 30 cápsulas",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-09-05",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "660707",
+   "nombre": "TERBINAFINA PENSA 250 mg COMPRIMIDOS EFG, 28 comprimidos",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-30",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+  },
+  {
+   "cn": "688832",
+   "nombre": "ZELBORAF 240 mg COMPRIMIDOS RECUBIERTOS CON PELICULA, 56 comprimidos",
+   "tipoProblemaSuministro": 4,
+   "fini": "2026-12-15",
+   "ffin": "2027-01-14",
+   "activo": true,
+   "observ": "Desabastecimiento temporal."
+  },
   {
    "cn": "625525",
    "nombre": "ACICLOVIR ALTAN 250 MG POLVO PARA SOLUCION PARA PERFUSION EFG , 50 viales",
@@ -45,11 +221,11 @@
   {
    "cn": "769980",
    "nombre": "AVTOZMA 162 MG SOLUCION INYECTABLE EN PLUMA PRECARGADA, 4 plumas precargadas de 0,9 ml",
-   "tipoProblemaSuministro": 5,
+   "tipoProblemaSuministro": 10,
    "fini": "2026-12-14",
    "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. Acondicionadas en un idioma distinto al castellano."
   },
   {
    "cn": "768068",
@@ -524,16 +700,16 @@
    "nombre": "MEMANTINA MYLAN 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-08",
+   "ffin": "2027-01-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "712871",
    "nombre": "OLAZAX 10MG COMPRIMIDOS EFG, 28 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-12-08",
-   "ffin": "2026-12-30",
+   "ffin": "2027-02-27",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
@@ -614,7 +790,7 @@
    "nombre": "TRINIPATCH 10 mg/ 24 HORAS PARCHES TRANSDÉRMICOS, 30 parches",
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-08",
-   "ffin": "2027-01-28",
+   "ffin": "2027-02-14",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -821,9 +997,9 @@
    "nombre": "MEMANTINA TEVA-RATIOPHARM 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-01",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "885988",
@@ -848,9 +1024,9 @@
    "nombre": "TRABECTEDINA EVER PHARMA 0,25 MG POLVO PARA CONCENTRADO PARA SOLUCIÓN PARA PERFUSIÓN EFG, 1 vial",
    "tipoProblemaSuministro": 10,
    "fini": "2026-12-01",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. con caducidad inferior a 3 meses para concursos adjudicados."
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. con caducidad inferior a 3 meses para concursos adjudicados.",
+   "ffin": null
   },
   {
    "cn": "762096",
@@ -893,7 +1069,7 @@
    "nombre": "ARTILOG 200 mg CAPSULAS DURAS , 30 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-30",
-   "ffin": "2026-12-24",
+   "ffin": "2027-01-07",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -911,9 +1087,9 @@
    "nombre": "CARBOPLATINO HIKMA 10 MG/ML SOLUCION PARA PERFUSION EFG, 1 vial de 15 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-30",
+   "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "675296",
@@ -1037,7 +1213,7 @@
    "nombre": "TRINIPATCH 5 mg/24 HORAS PARCHES TRANSDÉRMICOS, 30 parches",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-29",
-   "ffin": "2027-01-28",
+   "ffin": "2027-02-14",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -1080,11 +1256,11 @@
   {
    "cn": "718821",
    "nombre": "ATAMAX 80 MG CAPSULAS DURAS EFG 28 cápsulas",
-   "tipoProblemaSuministro": 7,
+   "tipoProblemaSuministro": 5,
    "fini": "2026-11-25",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Se puede solicitar como medicamento extranjero."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Está disponible Atomoxetina Cinfa 80 mg"
   },
   {
    "cn": "714133",
@@ -1100,9 +1276,9 @@
    "nombre": "BINOCRIT 30.000 UI/0,75 ML SOLUCION INYECTABLE EN UNA JERINGA PRECARGADA, 6 jeringas precargadas de 0,75 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-25",
+   "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "730918",
@@ -1307,9 +1483,9 @@
    "nombre": "SOLUVIT LIOFILIZADO PARA SOLUCION PARA PERFUSION, 10 viales",
    "tipoProblemaSuministro": 9,
    "fini": "2026-11-23",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas.",
+   "ffin": null
   },
   {
    "cn": "607120",
@@ -1478,7 +1654,7 @@
    "nombre": "PRO ULCO 15 mg CAPSULAS GASTRORRESISTENTES , 28 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-19",
-   "ffin": "2026-12-17",
+   "ffin": "2027-02-04",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -1802,7 +1978,7 @@
    "nombre": "LEVOFLOXACINO VIATRIS 500 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 1 comprimido",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-12",
-   "ffin": "2026-12-20",
+   "ffin": "2027-04-08",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -1973,9 +2149,9 @@
    "nombre": "ACARBOSA VIATRIS 50 MG COMPRIMIDOS, 100 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-05",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "722015",
@@ -1989,15 +2165,6 @@
   {
    "cn": "677261",
    "nombre": "LERCANIDIPINO NORMON 20 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-11-05",
-   "ffin": "2026-12-17",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "723851",
-   "nombre": "LEVOFLOXACINO KABI 5 MG/ML SOLUCION PARA PERFUSION EFG,20 frascos de 100 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-05",
    "activo": true,
@@ -2225,9 +2392,9 @@
    "nombre": "TICAGRELOR KERN PHARMA 90 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-02",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "703925",
@@ -2441,27 +2608,27 @@
    "nombre": "NEURONTIN 800 mg COMPRIMIDOS RECUBIERTOS CON PELICULA , 90 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-28",
+   "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "703505",
    "nombre": "NEXOBRID 5 g polvo y gel para gel, 1 vial de 5g de polvo + 1 frasco de 50g de gel diluyente",
    "tipoProblemaSuministro": 4,
    "fini": "2026-10-28",
+   "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Desabastecimiento temporal.",
-   "ffin": null
+   "observ": "Desabastecimiento temporal."
   },
   {
    "cn": "811786",
    "nombre": "PSICO SOMA GRAGEAS, 30 comprimidos",
    "tipoProblemaSuministro": 3,
    "fini": "2026-10-28",
+   "ffin": "2027-02-27",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
-   "ffin": null
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "811778",
@@ -2531,7 +2698,7 @@
    "nombre": "CANDESARTAN CILEXETILO/HIDROCLOROTIAZIDA NORMON 32 MG/12.5 MG COMPRIMIDOS EFG , 28 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-27",
-   "ffin": "2026-12-22",
+   "ffin": "2027-02-04",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -2675,7 +2842,7 @@
    "nombre": "VANDRAL RETARD 150 mg CAPSULAS DURAS DE LIBERACION PROLONGADA , 30 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-22",
-   "ffin": "2026-12-23",
+   "ffin": "2027-02-04",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -2729,9 +2896,9 @@
    "nombre": "PITAVASTATINA KERN PHARMA 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-21",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "817866",
@@ -2804,15 +2971,6 @@
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
-  },
-  {
-   "cn": "750976",
-   "nombre": "EPANUTIN 100 mg CAPSULAS DURAS , 100 cápsulas",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-10-19",
-   "ffin": "2026-12-17",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "717546",
@@ -2927,9 +3085,9 @@
    "nombre": "RALTEGRAVIR DR. REDDYS 600 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 10,
    "fini": "2026-10-15",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano"
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano",
+   "ffin": null
   },
   {
    "cn": "663198",
@@ -3026,7 +3184,7 @@
    "nombre": "CANDESARTAN CILEXETILO/HIDROCLOROTIAZIDA NORMON 8 MG/12.5 MG COMPRIMIDOS EFG, 28 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-12",
-   "ffin": "2026-12-22",
+   "ffin": "2027-02-04",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -3060,11 +3218,11 @@
   {
    "cn": "654213",
    "nombre": "MYOZYME 50 MG POLVO CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
-   "tipoProblemaSuministro": 4,
+   "tipoProblemaSuministro": 3,
    "fini": "2026-10-12",
+   "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Desabastecimiento temporal. Está disponible Pombility vial y Nexviadyme",
-   "ffin": null
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. Está disponible Nexviadyme y Pombility+Opfolda"
   },
   {
    "cn": "705804",
@@ -3215,7 +3373,7 @@
    "nombre": "ADISOCOL 300 MG COMPRIMIDOS EFG 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-05",
-   "ffin": "2026-12-30",
+   "ffin": "2027-01-30",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -3305,7 +3463,7 @@
    "nombre": "APREMILAST GLENMARK 30 MG COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-04",
-   "ffin": "2026-12-30",
+   "ffin": "2027-01-30",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -3380,15 +3538,6 @@
    "ffin": "2026-12-30",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "728902",
-   "nombre": "VEKLURY 100 MG POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
-   "tipoProblemaSuministro": 10,
-   "fini": "2026-09-30",
-   "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano",
-   "ffin": null
   },
   {
    "cn": "756925",
@@ -3611,7 +3760,7 @@
    "nombre": "BENDAMUSTINA GLENMARK 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 viales de 100 mg",
    "tipoProblemaSuministro": 10,
    "fini": "2026-09-15",
-   "ffin": "2026-12-30",
+   "ffin": "2027-01-14",
    "activo": true,
    "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. en un idioma distinto al castellano."
   },
@@ -3832,15 +3981,6 @@
    "ffin": null
   },
   {
-   "cn": "855288",
-   "nombre": "ZOFRAN  ZYDIS 4 mg LIOFILIZADO ORAL , 10 liofilizados",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-08-30",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
-  },
-  {
    "cn": "677289",
    "nombre": "LARGACTIL 40mg/ml GOTAS ORALES EN SOLUCION , 1 frasco de 30 ml",
    "tipoProblemaSuministro": 7,
@@ -3899,9 +4039,9 @@
    "nombre": "CEMIDON 60 MG/ML SOLUCIÓN INYECTABLE, 5 ampollas de 5 ml",
    "tipoProblemaSuministro": 7,
    "fini": "2026-08-23",
+   "ffin": "2026-12-23",
    "activo": true,
-   "observ": "Se puede solicitar como medicamento extranjero.",
-   "ffin": null
+   "observ": "Se puede solicitar como medicamento extranjero."
   },
   {
    "cn": "687438",
@@ -4016,7 +4156,7 @@
    "nombre": "OLMESARTAN/AMLODIPINO/HIDROCLOROTIAZIDA VISO FARMACEUTICA 40 MG/10 MG/12,5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-08-16",
-   "ffin": "2026-12-30",
+   "ffin": "2027-02-27",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
@@ -4025,7 +4165,7 @@
    "nombre": "OLMESARTAN/AMLODIPINO/HIDROCLOROTIAZIDA VISO FARMACEUTICA 40 MG/5 MG/25 MG COMPRIMIDOS RECUBIERTOS DE PELICULA EFG, 28 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-08-16",
-   "ffin": "2026-12-30",
+   "ffin": "2027-02-27",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
@@ -4484,9 +4624,9 @@
    "nombre": "GALANTAMINA TEVA-RATIO 8 MG CAPSULAS DURAS  DE LIBERACION PROLONGADA EFG, 28 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-07-20",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "771055",
@@ -4574,9 +4714,9 @@
    "nombre": "QUETIAPINA QUALIGEN FARMA 400 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-07-14",
+   "ffin": "2027-07-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "731079",
@@ -4781,9 +4921,9 @@
    "nombre": "MERCROMINA FILM 20 MG/ML SOLUCIÓN CUTÁNEA, 1 frasco de 30 ml",
    "tipoProblemaSuministro": 11,
    "fini": "2026-07-05",
+   "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción.",
-   "ffin": null
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
   },
   {
    "cn": "684180",
@@ -5015,18 +5155,18 @@
    "nombre": "APREMILAST ZENTIVA 30 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-06-15",
-   "ffin": "2027-01-30",
+   "ffin": "2027-02-16",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "764207",
    "nombre": "ATOMOXETINA TARBIS 80 MG CÁPSULAS DURAS EFG, 28 cápsulas",
-   "tipoProblemaSuministro": 7,
+   "tipoProblemaSuministro": 5,
    "fini": "2026-06-15",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Se puede solicitar como medicamento extranjero."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Está disponible Atomoxetina Cinfa 80 mg"
   },
   {
    "cn": "689966",
@@ -5051,7 +5191,7 @@
    "nombre": "ZONISAMIDA VISO FARMACEUTICA 25 MG  CAPSULAS DURAS EFG, 14 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-06-14",
-   "ffin": "2026-12-27",
+   "ffin": "2027-02-27",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -5420,7 +5560,7 @@
    "nombre": "ETORICOXIB VIATRIS 120 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 7 comprimidos (monodosis)",
    "tipoProblemaSuministro": 5,
    "fini": "2026-05-10",
-   "ffin": "2026-12-24",
+   "ffin": "2027-01-17",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -5519,7 +5659,7 @@
    "nombre": "LONITEN 10 mg comprimidos , 30 comprimidos",
    "tipoProblemaSuministro": 9,
    "fini": "2026-04-27",
-   "ffin": "2026-12-29",
+   "ffin": "2027-01-06",
    "activo": true,
    "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. Además, se puede solicitar como medicamento extranjero únicamente para aquellos pacientes que cumplan la indicación autorizada recogida en la ficha técnica y que no puedan acceder a él por las vías habituales de suministro."
   },
@@ -5582,7 +5722,7 @@
    "nombre": "DONEPEZILO FLAS VIATRIS PHARMACEUTICALS 10 MG COMPRIMIDOS BUCODISPERSABLES EFG, 28 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-04-20",
-   "ffin": "2026-12-20",
+   "ffin": "2027-11-07",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -5744,7 +5884,7 @@
    "nombre": "PERINDOPRIL/INDAPAMIDA VISO FARMACEUTICA 4 MG/1,25 MG COMPRIMIDOS EFG , 30 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-03-31",
-   "ffin": "2026-12-30",
+   "ffin": "2027-02-27",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
@@ -5934,7 +6074,7 @@
    "tipoProblemaSuministro": 9,
    "fini": "2026-03-15",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. A fin de complementar esta disponibilidad, hay unidades disponibles como medicamento extranjero, a través de Medicamentos en Situaciones Especiales (MSE). https://www.aemps.gob.es/medicamentos-de-uso-humano/acceso-a-medicamentos-en-situaciones-especiales/medicamentos-extranjeros/",
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas.",
    "ffin": null
   },
   {
@@ -6158,9 +6298,9 @@
    "nombre": "CELECOXIB TARBIS FARMA 200 MG CAPSULAS DURAS EFG , 30 capsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-02-23",
+   "ffin": "2027-01-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "664658",
@@ -6248,7 +6388,7 @@
    "nombre": "FINGOLIMOD GLENMARK 0,5 MG CAPSULAS DURAS EFG 28 capsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-02-11",
-   "ffin": "2026-12-30",
+   "ffin": "2027-06-29",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -6716,9 +6856,9 @@
    "nombre": "QUETIAPINA QUALIGEN FARMA 150 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2025-10-22",
+   "ffin": "2027-07-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "699572",
@@ -6734,9 +6874,9 @@
    "nombre": "BENDAMUSTINA AUROVITAS 2.5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 viales de 100 mg",
    "tipoProblemaSuministro": 10,
    "fini": "2025-10-21",
+   "ffin": "2027-01-28",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano",
-   "ffin": null
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano"
   },
   {
    "cn": "733088",
@@ -6878,9 +7018,9 @@
    "nombre": "GALANTAMINA CINFA 16 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG , 28 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2025-09-01",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "732793",
@@ -7643,9 +7783,9 @@
    "nombre": "GALANTAMINA CINFA 8 MG CAPSULAS DURAS DE LIBERACION PROLONGADA EFG , 28 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2025-01-16",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "988485",
@@ -7670,9 +7810,9 @@
    "nombre": "PSICOTRIC RETARD 600 MG COMPRIMIDOS DE LIBERACION PROLONGADA, 30 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2025-01-08",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "678503",
@@ -7697,9 +7837,9 @@
    "nombre": "QUETIAPINA QUALIGEN FARMA 200 MG COMPRIMIDOS DE LIBERACION PROLONGA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2024-12-01",
-   "ffin": "2026-12-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "730506",
