@@ -1,24 +1,72 @@
 {
- "actualizado": "2026-12-28T15:33:28+00:00",
- "total": 969,
+ "actualizado": "2026-12-29T14:31:44+00:00",
+ "total": 951,
  "nuevos_cn": [
-  "600716",
-  "656124",
-  "658977",
-  "667282",
-  "673780",
-  "731669",
-  "764992"
+  "650082",
+  "650084",
+  "663962",
+  "716110",
+  "719099"
  ],
  "resueltos_cn": [
-  "606965",
-  "663962",
-  "677138",
-  "718743",
-  "728933",
-  "765647"
+  "607455",
+  "607456",
+  "607458",
+  "662849",
+  "682740",
+  "682757",
+  "682765",
+  "682773",
+  "682781",
+  "682807",
+  "684001",
+  "684019",
+  "686858",
+  "708230",
+  "711007",
+  "711117",
+  "713695",
+  "730021",
+  "768068",
+  "901181"
  ],
  "resultados": [
+  {
+   "cn": "719099",
+   "nombre": "ATOMOXETINA CINFA 10 MG CAPSULAS DURAS EFG, 28 cápsulas (Blister PVC/PE/PCTFE-Al)",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-28",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "ffin": null
+  },
+  {
+   "cn": "716110",
+   "nombre": "BENDAMUSTINA KABI 2,5 MG/ML POLVO PARA CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 5 viales de 100 mg",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-28",
+   "ffin": "2027-01-24",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+  },
+  {
+   "cn": "650082",
+   "nombre": "PACLITAXEL HOSPIRA 6 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG , 1 vial de 16,7 ml",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-28",
+   "ffin": "2027-03-31",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+  },
+  {
+   "cn": "650084",
+   "nombre": "PACLITAXEL HOSPIRA 6 mg/ml CONCENTRADO PARA SOLUCION PARA PERFUSION EFG , 1 vial de 50 ml",
+   "tipoProblemaSuministro": 5,
+   "fini": "2026-12-28",
+   "ffin": "2027-02-04",
+   "activo": true,
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+  },
   {
    "cn": "656124",
    "nombre": "ALGI-MABO 500 MG CÁPSULAS DURAS , 20 cápsulas",
@@ -26,7 +74,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "673780",
@@ -35,7 +83,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "764992",
@@ -44,7 +92,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "731669",
@@ -53,7 +101,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-05-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "600716",
@@ -62,7 +110,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "667282",
@@ -71,7 +119,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-03-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "658977",
@@ -80,7 +128,7 @@
    "fini": "2026-12-27",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "700331",
@@ -89,7 +137,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-02-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "732486",
@@ -97,7 +145,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-22",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -107,7 +155,7 @@
    "fini": "2026-12-22",
    "ffin": "2028-02-28",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción. "
   },
   {
    "cn": "665718",
@@ -116,7 +164,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "860064",
@@ -125,7 +173,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Desabastecimiento temporal."
+   "observ": "Desabastecimiento temporal. "
   },
   {
    "cn": "731072",
@@ -134,7 +182,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "678961",
@@ -143,7 +191,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "667907",
@@ -152,7 +200,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "654334",
@@ -161,7 +209,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "656560",
@@ -170,7 +218,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "719167",
@@ -179,7 +227,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-03-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "664465",
@@ -188,7 +236,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-26",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "693628",
@@ -197,7 +245,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-04-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "762345",
@@ -206,7 +254,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-03-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "758015",
@@ -233,7 +281,7 @@
    "fini": "2026-12-22",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Desabastecimiento temporal."
+   "observ": "Desabastecimiento temporal. "
   },
   {
    "cn": "709769",
@@ -242,7 +290,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "732085",
@@ -251,7 +299,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "705266",
@@ -260,7 +308,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-03-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "712786",
@@ -269,7 +317,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción. "
   },
   {
    "cn": "700510",
@@ -278,7 +326,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales"
+   "observ": "El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales "
   },
   {
    "cn": "701002",
@@ -287,7 +335,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "691718",
@@ -296,7 +344,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "878561",
@@ -305,7 +353,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-02-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "718346",
@@ -313,7 +361,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-12-21",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
    "ffin": null
   },
   {
@@ -326,22 +374,13 @@
    "ffin": null
   },
   {
-   "cn": "708230",
-   "nombre": "IMIGRAN 6 mg solución inyectable , 2 jeringas precargadas de 0,5 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2026-12-21",
-   "ffin": "2027-02-15",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
    "cn": "695363",
    "nombre": "ITRACONAZOL CINFA 100 mg CAPSULAS EFG , 7 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-21",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "697131",
@@ -350,7 +389,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-03-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "732314",
@@ -359,7 +398,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-02-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "727332",
@@ -368,16 +407,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "730021",
-   "nombre": "TADALAFILO NORMOGEN 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 56 comprimidos",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-12-21",
-   "ffin": "2027-01-28",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "758762",
@@ -386,7 +416,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-01-24",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "603082",
@@ -395,7 +425,7 @@
    "fini": "2026-12-21",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "764529",
@@ -404,7 +434,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-19",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "767836",
@@ -413,7 +443,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "678888",
@@ -422,7 +452,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "705620",
@@ -431,7 +461,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "715534",
@@ -440,7 +470,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-02-03",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "759175",
@@ -449,7 +479,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-31",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "735506",
@@ -457,7 +487,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-20",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -467,7 +497,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "705033",
@@ -476,7 +506,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "765457",
@@ -485,7 +515,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "656438",
@@ -494,7 +524,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-03-22",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "654139",
@@ -503,7 +533,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-02-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "607348",
@@ -512,7 +542,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "691327",
@@ -521,7 +551,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "762440",
@@ -530,7 +560,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "756926",
@@ -539,7 +569,7 @@
    "fini": "2026-12-20",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "606622",
@@ -548,7 +578,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "767837",
@@ -557,7 +587,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "709107",
@@ -566,7 +596,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-02-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "640268",
@@ -575,7 +605,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "719062",
@@ -583,7 +613,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-12-17",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
    "ffin": null
   },
   {
@@ -602,7 +632,7 @@
    "fini": "2026-12-17",
    "ffin": "2026-12-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "723944",
@@ -611,7 +641,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-12",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "696772",
@@ -620,7 +650,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "732679",
@@ -629,7 +659,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "720955",
@@ -638,7 +668,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "674892",
@@ -647,7 +677,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "760532",
@@ -656,7 +686,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-01-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "825539",
@@ -665,7 +695,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Se puede solicitar como medicamento extranjero."
+   "observ": "Se puede solicitar como medicamento extranjero. "
   },
   {
    "cn": "689246",
@@ -674,7 +704,7 @@
    "fini": "2026-12-17",
    "ffin": "2027-12-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "685786",
@@ -683,7 +713,7 @@
    "fini": "2026-12-16",
    "ffin": "2027-02-02",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "726570",
@@ -691,7 +721,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-16",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -701,7 +731,7 @@
    "fini": "2026-12-16",
    "ffin": "2027-01-11",
    "activo": true,
-   "observ": "Se puede solicitar como medicamento extranjero."
+   "observ": "Se puede solicitar como medicamento extranjero. "
   },
   {
    "cn": "695598",
@@ -710,7 +740,7 @@
    "fini": "2026-12-16",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "656144",
@@ -718,7 +748,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-16",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -728,7 +758,7 @@
    "fini": "2026-12-16",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales"
+   "observ": "El Titular de Autorización de Comercialización está realizando una distribución controlada a hospitales "
   },
   {
    "cn": "660515",
@@ -737,7 +767,7 @@
    "fini": "2026-12-16",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "730662",
@@ -746,7 +776,7 @@
    "fini": "2026-12-16",
    "ffin": "2027-01-24",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "693685",
@@ -755,7 +785,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "714129",
@@ -764,7 +794,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-01-12",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "703398",
@@ -773,7 +803,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "726446",
@@ -790,7 +820,7 @@
    "tipoProblemaSuministro": 11,
    "fini": "2026-12-15",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción.",
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción. ",
    "ffin": null
   },
   {
@@ -800,7 +830,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-02-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "729546",
@@ -809,7 +839,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-01-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "660620",
@@ -818,7 +848,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "722322",
@@ -827,7 +857,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-09-05",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "660707",
@@ -836,7 +866,7 @@
    "fini": "2026-12-15",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "688832",
@@ -845,7 +875,7 @@
    "fini": "2026-12-15",
    "ffin": "2026-12-29",
    "activo": true,
-   "observ": "Desabastecimiento temporal."
+   "observ": "Desabastecimiento temporal. "
   },
   {
    "cn": "625525",
@@ -863,7 +893,7 @@
    "fini": "2026-12-14",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "769980",
@@ -875,22 +905,13 @@
    "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. Acondicionadas en un idioma distinto al castellano."
   },
   {
-   "cn": "768068",
-   "nombre": "KISQALI 200 MG COMPRIMIDOS RECUBIERTOS CON PELICULA, 21 comprimidos (PA/Alu/PVC)",
-   "tipoProblemaSuministro": 10,
-   "fini": "2026-12-14",
-   "ffin": "2027-01-03",
-   "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional."
-  },
-  {
    "cn": "680418",
    "nombre": "MICOFENOLATO MOFETILO NORMON 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 50 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-14",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "762399",
@@ -899,7 +920,7 @@
    "fini": "2026-12-14",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "660510",
@@ -908,7 +929,7 @@
    "fini": "2026-12-14",
    "ffin": "2027-01-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "732153",
@@ -916,7 +937,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -926,7 +947,7 @@
    "fini": "2026-12-13",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "854950",
@@ -935,7 +956,7 @@
    "fini": "2026-12-13",
    "ffin": "2027-05-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "724840",
@@ -944,7 +965,7 @@
    "fini": "2026-12-13",
    "ffin": "2026-12-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "964338",
@@ -953,7 +974,7 @@
    "fini": "2026-12-13",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "697461",
@@ -961,7 +982,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -970,7 +991,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-13",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -979,7 +1000,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -989,7 +1010,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-02-18",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "653101",
@@ -998,7 +1019,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "665906",
@@ -1007,7 +1028,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "763289",
@@ -1016,16 +1037,16 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "728790",
    "nombre": "DOCETAXEL GLENMARK 20 MG/1 ML CONCENTRADO PARA SOLUCION PARA PERFUSION EFG, 1 vial de 4 ml",
-   "tipoProblemaSuministro": 5,
+   "tipoProblemaSuministro": 4,
    "fini": "2026-12-10",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Desabastecimiento temporal. "
   },
   {
    "cn": "769303",
@@ -1042,7 +1063,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1052,7 +1073,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "704876",
@@ -1070,7 +1091,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción. "
   },
   {
    "cn": "764767",
@@ -1079,7 +1100,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "770359",
@@ -1088,7 +1109,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "770360",
@@ -1097,7 +1118,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "695367",
@@ -1105,7 +1126,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1115,7 +1136,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "660926",
@@ -1124,7 +1145,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-06-29",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "724214",
@@ -1133,7 +1154,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "723959",
@@ -1142,7 +1163,7 @@
    "fini": "2026-12-10",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "866228",
@@ -1150,7 +1171,7 @@
    "tipoProblemaSuministro": 6,
    "fini": "2026-12-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1160,16 +1181,7 @@
    "fini": "2026-12-09",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
-  },
-  {
-   "cn": "662849",
-   "nombre": "CONBRIZA 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA , 28 comprimidos",
-   "tipoProblemaSuministro": 3,
-   "fini": "2026-12-09",
-   "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
-   "ffin": null
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "706403",
@@ -1178,7 +1190,7 @@
    "fini": "2026-12-09",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "673630",
@@ -1186,7 +1198,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1195,7 +1207,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1205,7 +1217,7 @@
    "fini": "2026-12-09",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "654141",
@@ -1214,7 +1226,7 @@
    "fini": "2026-12-09",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "728829",
@@ -1223,7 +1235,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "730043",
@@ -1232,7 +1244,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "674127",
@@ -1250,7 +1262,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-03-04",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "765999",
@@ -1258,7 +1270,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1268,7 +1280,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "714077",
@@ -1277,7 +1289,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "652705",
@@ -1286,7 +1298,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "723800",
@@ -1295,7 +1307,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-09-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "694890",
@@ -1303,7 +1315,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1311,9 +1323,9 @@
    "nombre": "MEDSAMIC 100 MG/ML SOLUCION INYECTABLE EFG, 10 ampollas de 5 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-08",
+   "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "698276",
@@ -1322,7 +1334,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "607817",
@@ -1331,7 +1343,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional."
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. "
   },
   {
    "cn": "712871",
@@ -1340,7 +1352,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "708368",
@@ -1349,7 +1361,7 @@
    "fini": "2026-12-08",
    "ffin": "2026-12-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "765686",
@@ -1367,7 +1379,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "600514",
@@ -1376,7 +1388,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "660511",
@@ -1385,7 +1397,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-03-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "660518",
@@ -1394,7 +1406,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-02-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "658976",
@@ -1403,7 +1415,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
   },
   {
    "cn": "668335",
@@ -1412,7 +1424,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "685857",
@@ -1420,7 +1432,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1430,7 +1442,7 @@
    "fini": "2026-12-08",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "728639",
@@ -1439,7 +1451,7 @@
    "fini": "2026-12-03",
    "ffin": "2027-05-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "769243",
@@ -1457,7 +1469,7 @@
    "fini": "2026-12-03",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "712163",
@@ -1475,7 +1487,7 @@
    "fini": "2026-12-03",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "999905",
@@ -1484,7 +1496,7 @@
    "fini": "2026-12-03",
    "ffin": "2027-05-02",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
   },
   {
    "cn": "764505",
@@ -1492,7 +1504,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-03",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1502,7 +1514,7 @@
    "fini": "2026-12-03",
    "ffin": "2027-05-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "762095",
@@ -1511,7 +1523,7 @@
    "fini": "2026-12-03",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "705265",
@@ -1520,7 +1532,7 @@
    "fini": "2026-12-02",
    "ffin": "2027-03-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "655050",
@@ -1529,7 +1541,7 @@
    "fini": "2026-12-02",
    "ffin": "2027-01-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "709952",
@@ -1537,7 +1549,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-02",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1547,7 +1559,7 @@
    "fini": "2026-12-02",
    "ffin": "2027-02-18",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "672241",
@@ -1555,7 +1567,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-02",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1565,7 +1577,7 @@
    "fini": "2026-12-02",
    "ffin": "2027-01-24",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "759244",
@@ -1574,7 +1586,7 @@
    "fini": "2026-12-02",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "668061",
@@ -1582,7 +1594,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-12-01",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
    "ffin": null
   },
   {
@@ -1592,7 +1604,7 @@
    "fini": "2026-12-01",
    "ffin": "2027-05-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "885988",
@@ -1600,7 +1612,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-12-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1610,7 +1622,7 @@
    "fini": "2026-12-01",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "762908",
@@ -1628,7 +1640,7 @@
    "fini": "2026-12-01",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "770463",
@@ -1637,7 +1649,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "770467",
@@ -1646,7 +1658,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "770474",
@@ -1655,7 +1667,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "700849",
@@ -1664,7 +1676,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "724170",
@@ -1673,7 +1685,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "675296",
@@ -1682,16 +1694,16 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "758175",
    "nombre": "LAPATINIB STADA 250 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 140 (2 x 70) comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-30",
+   "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Está disponible Tyverb",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. Está disponible Tyverb"
   },
   {
    "cn": "884742",
@@ -1700,7 +1712,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-03-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "664929",
@@ -1709,7 +1721,7 @@
    "fini": "2026-11-30",
    "ffin": "2027-01-04",
    "activo": true,
-   "observ": "Desabastecimiento temporal."
+   "observ": "Desabastecimiento temporal. "
   },
   {
    "cn": "731084",
@@ -1727,7 +1739,7 @@
    "fini": "2026-11-29",
    "ffin": "2027-11-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "672514",
@@ -1736,7 +1748,7 @@
    "fini": "2026-11-29",
    "ffin": "2027-02-18",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "764005",
@@ -1745,7 +1757,7 @@
    "fini": "2026-11-29",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "724072",
@@ -1753,7 +1765,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
    "ffin": null
   },
   {
@@ -1763,7 +1775,7 @@
    "fini": "2026-11-29",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "659432",
@@ -1772,7 +1784,7 @@
    "fini": "2026-11-29",
    "ffin": "2027-05-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "885178",
@@ -1781,7 +1793,7 @@
    "fini": "2026-11-29",
    "ffin": "2026-12-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "668343",
@@ -1790,7 +1802,7 @@
    "fini": "2026-11-29",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "602712",
@@ -1799,7 +1811,7 @@
    "fini": "2026-11-26",
    "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
   },
   {
    "cn": "654124",
@@ -1808,7 +1820,7 @@
    "fini": "2026-11-26",
    "ffin": "2027-03-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
   },
   {
    "cn": "763291",
@@ -1816,7 +1828,16 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-26",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "ffin": null
+  },
+  {
+   "cn": "663962",
+   "nombre": "REQUIP 5 mg COMPRIMIDOS RECUBIERTOS CON PELICULA , 84 comprimidos",
+   "tipoProblemaSuministro": 3,
+   "fini": "2026-11-26",
+   "activo": true,
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
    "ffin": null
   },
   {
@@ -1835,7 +1856,7 @@
    "fini": "2026-11-25",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "730918",
@@ -1844,7 +1865,7 @@
    "fini": "2026-11-25",
    "ffin": "2027-01-13",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "764191",
@@ -1861,7 +1882,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -1870,7 +1891,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -1880,7 +1901,7 @@
    "fini": "2026-11-24",
    "ffin": "2027-03-02",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "728083",
@@ -1889,7 +1910,7 @@
    "fini": "2026-11-24",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "721628",
@@ -1907,7 +1928,7 @@
    "fini": "2026-11-24",
    "ffin": "2028-10-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "707966",
@@ -1925,7 +1946,7 @@
    "fini": "2026-11-24",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "768283",
@@ -1934,7 +1955,7 @@
    "fini": "2026-11-24",
    "ffin": "2027-03-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "700412",
@@ -1943,7 +1964,7 @@
    "fini": "2026-11-24",
    "ffin": "2027-02-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "764522",
@@ -1952,7 +1973,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "731533",
@@ -1961,7 +1982,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-02-28",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "744085",
@@ -1970,7 +1991,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-03-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "711005",
@@ -1979,7 +2000,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "816223",
@@ -1988,7 +2009,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "680788",
@@ -1996,7 +2017,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-23",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2006,7 +2027,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-01-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "607120",
@@ -2015,7 +2036,7 @@
    "fini": "2026-11-23",
    "ffin": "2027-12-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "758029",
@@ -2033,7 +2054,7 @@
    "fini": "2026-11-22",
    "ffin": "2027-03-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "660456",
@@ -2050,7 +2071,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-22",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2060,7 +2081,7 @@
    "fini": "2026-11-22",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "731500",
@@ -2069,7 +2090,7 @@
    "fini": "2026-11-22",
    "ffin": "2027-02-16",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "704618",
@@ -2078,7 +2099,7 @@
    "fini": "2026-11-22",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "730228",
@@ -2087,7 +2108,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "654825",
@@ -2105,7 +2126,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "714903",
@@ -2114,7 +2135,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "707990",
@@ -2123,7 +2144,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "701574",
@@ -2132,7 +2153,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "718507",
@@ -2150,7 +2171,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-02-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "686578",
@@ -2159,7 +2180,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-02-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "663248",
@@ -2168,7 +2189,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-01-12",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "858506",
@@ -2177,7 +2198,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "718784",
@@ -2186,7 +2207,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "729114",
@@ -2204,7 +2225,7 @@
    "fini": "2026-11-19",
    "ffin": "2027-01-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "767114",
@@ -2213,7 +2234,7 @@
    "fini": "2026-11-18",
    "ffin": "2027-03-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "722237",
@@ -2222,7 +2243,7 @@
    "fini": "2026-11-18",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "652764",
@@ -2230,7 +2251,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-18",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2240,7 +2261,7 @@
    "fini": "2026-11-18",
    "ffin": "2027-03-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "764314",
@@ -2249,7 +2270,7 @@
    "fini": "2026-11-18",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "949891",
@@ -2267,7 +2288,7 @@
    "fini": "2026-11-18",
    "ffin": "2027-05-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "731459",
@@ -2276,7 +2297,7 @@
    "fini": "2026-11-17",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "700639",
@@ -2284,7 +2305,7 @@
    "tipoProblemaSuministro": 9,
    "fini": "2026-11-17",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. ",
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas.",
    "ffin": null
   },
   {
@@ -2294,7 +2315,7 @@
    "fini": "2026-11-17",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
   },
   {
    "cn": "703896",
@@ -2303,7 +2324,7 @@
    "fini": "2026-11-17",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "719676",
@@ -2312,7 +2333,7 @@
    "fini": "2026-11-16",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "719677",
@@ -2321,7 +2342,7 @@
    "fini": "2026-11-16",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "704315",
@@ -2330,7 +2351,7 @@
    "fini": "2026-11-16",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
   },
   {
    "cn": "715600",
@@ -2338,7 +2359,7 @@
    "tipoProblemaSuministro": 11,
    "fini": "2026-11-16",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción. ",
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción.",
    "ffin": null
   },
   {
@@ -2348,7 +2369,7 @@
    "fini": "2026-11-16",
    "ffin": "2027-06-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "763017",
@@ -2364,9 +2385,9 @@
    "nombre": "VILDAGLIPTINA/METFORMINA VIATRIS 50 MG/1.000 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-11-16",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "764568",
@@ -2374,7 +2395,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-16",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2384,7 +2405,7 @@
    "fini": "2026-11-15",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "705617",
@@ -2393,7 +2414,7 @@
    "fini": "2026-11-15",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "653608",
@@ -2402,7 +2423,7 @@
    "fini": "2026-11-15",
    "ffin": "2027-05-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "726494",
@@ -2411,7 +2432,7 @@
    "fini": "2026-11-15",
    "ffin": "2027-07-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "674883",
@@ -2420,7 +2441,7 @@
    "fini": "2026-11-15",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "859645",
@@ -2438,7 +2459,7 @@
    "fini": "2026-11-12",
    "ffin": "2027-08-30",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "683979",
@@ -2447,7 +2468,7 @@
    "fini": "2026-11-12",
    "ffin": "2027-01-29",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
   },
   {
    "cn": "730887",
@@ -2456,7 +2477,7 @@
    "fini": "2026-11-12",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "707988",
@@ -2465,7 +2486,7 @@
    "fini": "2026-11-12",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "901207",
@@ -2473,7 +2494,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-12",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2483,7 +2504,7 @@
    "fini": "2026-11-12",
    "ffin": "2027-04-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "652160",
@@ -2492,7 +2513,7 @@
    "fini": "2026-11-12",
    "ffin": "2027-02-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "674878",
@@ -2501,7 +2522,7 @@
    "fini": "2026-11-11",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "652981",
@@ -2510,7 +2531,7 @@
    "fini": "2026-11-10",
    "ffin": "2027-01-31",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "847103",
@@ -2519,7 +2540,7 @@
    "fini": "2026-11-10",
    "ffin": "2027-01-24",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "691325",
@@ -2528,7 +2549,7 @@
    "fini": "2026-11-10",
    "ffin": "2027-02-01",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "769284",
@@ -2536,7 +2557,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2546,7 +2567,7 @@
    "fini": "2026-11-09",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "704247",
@@ -2555,7 +2576,7 @@
    "fini": "2026-11-09",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "677525",
@@ -2564,7 +2585,7 @@
    "fini": "2026-11-09",
    "ffin": "2027-06-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "765171",
@@ -2573,16 +2594,7 @@
    "fini": "2026-11-09",
    "ffin": "2027-01-06",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
-  },
-  {
-   "cn": "713695",
-   "nombre": "ESPIRONOLACTONA ACCORD 25 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 20 comprimidos",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-11-09",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "787226",
@@ -2599,7 +2611,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2609,7 +2621,7 @@
    "fini": "2026-11-09",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "724989",
@@ -2618,7 +2630,7 @@
    "fini": "2026-11-09",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "700506",
@@ -2626,7 +2638,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-08",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2636,7 +2648,7 @@
    "fini": "2026-11-05",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "726523",
@@ -2645,7 +2657,7 @@
    "fini": "2026-11-05",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "693282",
@@ -2662,7 +2674,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-05",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2671,7 +2683,7 @@
    "tipoProblemaSuministro": 6,
    "fini": "2026-11-05",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2681,7 +2693,7 @@
    "fini": "2026-11-04",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "723789",
@@ -2689,7 +2701,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2698,7 +2710,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2708,7 +2720,7 @@
    "fini": "2026-11-04",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "698825",
@@ -2716,7 +2728,7 @@
    "tipoProblemaSuministro": 6,
    "fini": "2026-11-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2726,7 +2738,7 @@
    "fini": "2026-11-04",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "917070",
@@ -2734,7 +2746,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-03",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2753,7 +2765,7 @@
    "fini": "2026-11-03",
    "ffin": "2027-03-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "661244",
@@ -2761,7 +2773,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-11-03",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
    "ffin": null
   },
   {
@@ -2769,9 +2781,9 @@
    "nombre": "PRO ULCO 30 mg CAPSULAS GASTRORRESISTENTES , 28 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-03",
-   "ffin": "2026-12-29",
+   "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "661231",
@@ -2780,7 +2792,7 @@
    "fini": "2026-11-03",
    "ffin": "2026-12-30",
    "activo": true,
-   "observ": "Desabastecimiento temporal. "
+   "observ": "Desabastecimiento temporal."
   },
   {
    "cn": "658183",
@@ -2788,7 +2800,7 @@
    "tipoProblemaSuministro": 6,
    "fini": "2026-11-02",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2798,7 +2810,7 @@
    "fini": "2026-11-02",
    "ffin": "2027-02-02",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "762104",
@@ -2807,7 +2819,7 @@
    "fini": "2026-11-02",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "694686",
@@ -2816,7 +2828,7 @@
    "fini": "2026-11-02",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "792291",
@@ -2825,7 +2837,7 @@
    "fini": "2026-11-02",
    "ffin": "2027-01-17",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "798330",
@@ -2843,7 +2855,7 @@
    "fini": "2026-11-02",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "763674",
@@ -2851,7 +2863,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-11-02",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2861,7 +2873,7 @@
    "fini": "2026-11-02",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "762705",
@@ -2870,7 +2882,7 @@
    "fini": "2026-11-01",
    "ffin": "2026-12-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "729347",
@@ -2878,7 +2890,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2888,7 +2900,7 @@
    "fini": "2026-10-29",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "703561",
@@ -2897,7 +2909,7 @@
    "fini": "2026-10-29",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "697764",
@@ -2906,7 +2918,7 @@
    "fini": "2026-10-29",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "759460",
@@ -2915,7 +2927,7 @@
    "fini": "2026-10-29",
    "ffin": "2027-04-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "766174",
@@ -2941,7 +2953,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2950,7 +2962,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -2960,7 +2972,7 @@
    "fini": "2026-10-29",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "675494",
@@ -2968,7 +2980,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3004,7 +3016,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-10-28",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
    "ffin": null
   },
   {
@@ -3013,7 +3025,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-10-28",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
    "ffin": null
   },
   {
@@ -3023,7 +3035,7 @@
    "fini": "2026-10-28",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existen tratamientos alternativos no sujetos a prescripción. "
+   "observ": "Existen tratamientos alternativos no sujetos a prescripción."
   },
   {
    "cn": "765634",
@@ -3031,7 +3043,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3041,7 +3053,7 @@
    "fini": "2026-10-28",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "884676",
@@ -3050,7 +3062,7 @@
    "fini": "2026-10-28",
    "ffin": "2027-02-07",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "703505",
@@ -3059,7 +3071,7 @@
    "fini": "2026-10-28",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Desabastecimiento temporal. "
+   "observ": "Desabastecimiento temporal."
   },
   {
    "cn": "811786",
@@ -3068,7 +3080,7 @@
    "fini": "2026-10-28",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "811778",
@@ -3077,7 +3089,7 @@
    "fini": "2026-10-28",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "954867",
@@ -3085,7 +3097,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3095,7 +3107,7 @@
    "fini": "2026-10-28",
    "ffin": "2026-12-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "662497",
@@ -3121,7 +3133,7 @@
    "tipoProblemaSuministro": 10,
    "fini": "2026-10-28",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. ",
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional.",
    "ffin": null
   },
   {
@@ -3131,7 +3143,7 @@
    "fini": "2026-10-27",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "728509",
@@ -3140,7 +3152,7 @@
    "fini": "2026-10-27",
    "ffin": "2027-03-11",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "868166",
@@ -3149,7 +3161,7 @@
    "fini": "2026-10-27",
    "ffin": "2027-01-07",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "727689",
@@ -3158,7 +3170,7 @@
    "fini": "2026-10-26",
    "ffin": "2027-01-24",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "681923",
@@ -3167,7 +3179,7 @@
    "fini": "2026-10-26",
    "ffin": "2027-03-29",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "831446",
@@ -3176,7 +3188,7 @@
    "fini": "2026-10-26",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "877530",
@@ -3185,7 +3197,7 @@
    "fini": "2026-10-26",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "951269",
@@ -3194,7 +3206,7 @@
    "fini": "2026-10-26",
    "ffin": "2027-12-26",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. "
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
    "cn": "730290",
@@ -3203,7 +3215,7 @@
    "fini": "2026-10-26",
    "ffin": "2027-01-28",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. "
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
   },
   {
    "cn": "730302",
@@ -3212,7 +3224,7 @@
    "fini": "2026-10-25",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "661664",
@@ -3221,7 +3233,7 @@
    "fini": "2026-10-25",
    "ffin": "2027-01-14",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "763340",
@@ -3230,7 +3242,7 @@
    "fini": "2026-10-22",
    "ffin": "2027-03-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "721228",
@@ -3239,7 +3251,7 @@
    "fini": "2026-10-22",
    "ffin": "2027-02-25",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "677414",
@@ -3248,7 +3260,7 @@
    "fini": "2026-10-22",
    "ffin": "2026-12-29",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "735035",
@@ -3257,7 +3269,7 @@
    "fini": "2026-10-22",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "677694",
@@ -3266,7 +3278,7 @@
    "fini": "2026-10-21",
    "ffin": "2027-01-10",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "698692",
@@ -3274,7 +3286,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3284,7 +3296,7 @@
    "fini": "2026-10-21",
    "ffin": "2027-03-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "764645",
@@ -3292,7 +3304,7 @@
    "tipoProblemaSuministro": 9,
    "fini": "2026-10-21",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. ",
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas.",
    "ffin": null
   },
   {
@@ -3302,16 +3314,16 @@
    "fini": "2026-10-21",
    "ffin": "2027-01-26",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "728174",
    "nombre": "PITAVASTATINA KERN PHARMA 2 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 28 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-21",
+   "ffin": "2027-01-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "757389",
@@ -3320,7 +3332,7 @@
    "fini": "2026-10-21",
    "ffin": "2027-03-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "757386",
@@ -3329,7 +3341,7 @@
    "fini": "2026-10-21",
    "ffin": "2027-03-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "757392",
@@ -3338,7 +3350,7 @@
    "fini": "2026-10-21",
    "ffin": "2027-03-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "757396",
@@ -3347,16 +3359,16 @@
    "fini": "2026-10-21",
    "ffin": "2027-03-31",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "733351",
    "nombre": "VILDAGLIPTINA/METFORMINA VIATRIS 50 MG/850 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 6,
    "fini": "2026-10-21",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "968818",
@@ -3364,7 +3376,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-10-20",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
    "ffin": null
   },
   {
@@ -3373,7 +3385,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-20",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3382,7 +3394,7 @@
    "tipoProblemaSuministro": 3,
    "fini": "2026-10-19",
    "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. ",
+   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados.",
    "ffin": null
   },
   {
@@ -3392,7 +3404,7 @@
    "fini": "2026-10-18",
    "ffin": "2027-05-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
   {
    "cn": "727690",
@@ -3409,7 +3421,7 @@
    "tipoProblemaSuministro": 9,
    "fini": "2026-10-18",
    "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas. ",
+   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas.",
    "ffin": null
   },
   {
@@ -3419,7 +3431,7 @@
    "fini": "2026-10-18",
    "ffin": "2027-01-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "680734",
@@ -3428,7 +3440,7 @@
    "fini": "2026-10-18",
    "ffin": "2027-03-23",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "723453",
@@ -3436,7 +3448,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-18",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3446,7 +3458,7 @@
    "fini": "2026-10-18",
    "ffin": "2027-05-09",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "709775",
@@ -3455,7 +3467,7 @@
    "fini": "2026-10-15",
    "ffin": "2026-12-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "765890",
@@ -3464,7 +3476,7 @@
    "fini": "2026-10-15",
    "ffin": "2027-06-29",
    "activo": true,
-   "observ": "Desabastecimiento temporal. "
+   "observ": "Desabastecimiento temporal."
   },
   {
    "cn": "673141",
@@ -3472,7 +3484,7 @@
    "tipoProblemaSuministro": 5,
    "fini": "2026-10-15",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
    "ffin": null
   },
   {
@@ -3482,7 +3494,7 @@
    "fini": "2026-10-15",
    "ffin": "2027-02-27",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "765119",
@@ -3500,7 +3512,7 @@
    "fini": "2026-10-15",
    "ffin": "2027-04-29",
    "activo": true,
-   "observ": "Se puede solicitar como medicamento extranjero. "
+   "observ": "Se puede solicitar como medicamento extranjero."
   },
   {
    "cn": "700683",
@@ -3518,7 +3530,7 @@
    "fini": "2026-10-14",
    "ffin": "2027-12-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "726807",
@@ -3536,7 +3548,7 @@
    "fini": "2026-10-13",
    "ffin": "2028-10-15",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "705511",
@@ -3545,16 +3557,16 @@
    "fini": "2026-10-13",
    "ffin": "2027-02-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "723604",
    "nombre": "EVEROLIMUS DR. REDDYS 10 MG COMPRIMIDOS EFG, 30 comprimidos",
    "tipoProblemaSuministro": 10,
    "fini": "2026-10-13",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano para concursos adjudicados."
+   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. acondicionadas en un idioma distinto al castellano para concursos adjudicados.",
+   "ffin": null
   },
   {
    "cn": "696620",
@@ -3563,7 +3575,7 @@
    "fini": "2026-10-12",
    "ffin": "2027-02-04",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "689793",
@@ -3572,7 +3584,7 @@
    "fini": "2026-10-12",
    "ffin": "2027-03-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "708430",
@@ -3581,7 +3593,7 @@
    "fini": "2026-10-12",
    "ffin": "2027-01-21",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "729601",
@@ -3590,34 +3602,7 @@
    "fini": "2026-10-12",
    "ffin": "2027-03-15",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. "
-  },
-  {
-   "cn": "654213",
-   "nombre": "MYOZYME 50 MG POLVO CONCENTRADO PARA SOLUCION PARA PERFUSION, 1 vial",
-   "tipoProblemaSuministro": 3,
-   "fini": "2026-10-12",
-   "ffin": "2027-02-25",
-   "activo": true,
-   "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados. Está disponible Nexviadyme y Pombility+Opfolda"
-  },
-  {
-   "cn": "705804",
-   "nombre": "LEVODOPA/CARBIDOPA/ENTACAPONA KERN PHARMA 100 mg/25 mg /200 mg COMPRIMIDOS RECUBIERTOS CON PELÍCULA EFG , 100 comprimidos",
-   "tipoProblemaSuministro": 6,
-   "fini": "2026-10-08",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración. ",
-   "ffin": null
-  },
-  {
-   "cn": "701742",
-   "nombre": "MOXIFLOXACINO KERN PHARMA 400 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 7 comprimidos",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-10-08",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración. ",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "654213",
@@ -3874,11 +3859,11 @@
   {
    "cn": "667193",
    "nombre": "FLUOROURACILO ACCORD 50 mg/ml SOLUCION INYECTABLE O PARA PERFUSION EFG, 1 vial de 5 ml",
-   "tipoProblemaSuministro": 10,
+   "tipoProblemaSuministro": 5,
    "fini": "2026-09-30",
-   "ffin": "2026-12-30",
    "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. con caducidad inferior a 3 meses."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "770196",
@@ -4407,7 +4392,7 @@
    "nombre": "DESLORATADINA VIATRIS 5 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 20 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-08-23",
-   "ffin": "2027-01-10",
+   "ffin": "2027-09-06",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -4520,15 +4505,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "711117",
-   "nombre": "IMATINIB TEVA 100 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 60 comprimidos",
-   "tipoProblemaSuministro": 10,
-   "fini": "2026-08-10",
-   "activo": true,
-   "observ": "La AEMPS ha autorizado unidades por comercialización excepcional. Se ha autorizado la comercialización de unidades acondicionadas en otro idioma.",
-   "ffin": null
-  },
-  {
    "cn": "710437",
    "nombre": "ACIDO TRANEXAMICO ZENTIVA 500 mg COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 30 comprimidos",
    "tipoProblemaSuministro": 5,
@@ -4551,7 +4527,7 @@
    "nombre": "TOBREX UNGÜENTO OFTÁLMICO 3 MG/G POMADA OFTÁLMICA , 1 tubo de 3,5 g",
    "tipoProblemaSuministro": 9,
    "fini": "2026-08-06",
-   "ffin": "2027-01-03",
+   "ffin": "2027-01-10",
    "activo": true,
    "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
   },
@@ -4581,15 +4557,6 @@
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
    "ffin": null
-  },
-  {
-   "cn": "686858",
-   "nombre": "ESCITALOPRAM VISO FARMACEUTICA 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 28 comprimidos (Al/Al)",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-08-04",
-   "ffin": "2027-02-27",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "727831",
@@ -5942,33 +5909,6 @@
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
-   "cn": "607455",
-   "nombre": "IOMERON 300 MG IODO/ML SOLUCIÓN INYECTABLE ,1 frasco de 500 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2026-04-22",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "607456",
-   "nombre": "IOMERON 350 MG IODO/ML SOLUCIÓN INYECTABLE ,1 frasco de 500 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2026-04-22",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "607458",
-   "nombre": "IOMERON 400 MG IODO/ML SOLUCIÓN INYECTABLE ,1 frasco de 500 ml",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-04-22",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
    "cn": "726898",
    "nombre": "ACIDO VALPROICO AUROVITAS 500 MG COMPRIMIDOS DE LIBERACION PROLONGADA EFG, 100 comprimidos",
    "tipoProblemaSuministro": 5,
@@ -6034,15 +5974,6 @@
   {
    "cn": "686854",
    "nombre": "ESCITALOPRAM VISO FARMACEUTICA 15 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG , 28 comprimidos (Al/Al)",
-   "tipoProblemaSuministro": 5,
-   "fini": "2026-04-13",
-   "ffin": "2027-02-27",
-   "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "711007",
-   "nombre": "ESCITALOPRAM VISO FARMACEUTICA 15 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG,56 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-04-13",
    "ffin": "2027-02-27",
@@ -6270,7 +6201,7 @@
    "nombre": "TADALAFILO MYLAN 20 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 12 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2026-03-19",
-   "ffin": "2027-01-10",
+   "ffin": "2027-07-06",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
@@ -6657,9 +6588,9 @@
    "nombre": "INTRALIPID 200 mg/ml EMULSION PARA PERFUSION, 1 bolsa de 500 ml",
    "tipoProblemaSuministro": 5,
    "fini": "2026-02-10",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "659973",
@@ -6738,9 +6669,9 @@
    "nombre": "BICAVERA GLUCOSA 2,3%, Calcio 1,75 mmol/l SOLUCION PARA DIALISIS PERITONEAL , 4 bolsas de 2.000 ml ",
    "tipoProblemaSuministro": 6,
    "fini": "2026-01-22",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "731531",
@@ -7305,7 +7236,7 @@
    "nombre": "FILIOP 40 MICROGRAMOS/ML + 5 MG/ML COLIRIO EN SOLUCION 1 frasco de 2,5 ml ",
    "tipoProblemaSuministro": 6,
    "fini": "2025-08-20",
-   "ffin": "2026-12-31",
+   "ffin": "2027-12-30",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con los mismos principios activos y para la misma vía de administración."
   },
@@ -7463,60 +7394,6 @@
    "observ": "El médico prescriptor deberá determinar la posibilidad de utilizar otros tratamientos comercializados."
   },
   {
-   "cn": "682807",
-   "nombre": "IOMERON 250 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 100 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2025-07-06",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "682781",
-   "nombre": "IOMERON 300 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 50 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2025-07-06",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "682757",
-   "nombre": "IOMERON 350 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 200 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2025-07-06",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "684019",
-   "nombre": "IOMERON 350 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 50 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2025-07-06",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "682740",
-   "nombre": "IOMERON 400 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 100 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2025-07-06",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "684001",
-   "nombre": "IOMERON 400 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 50 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2025-07-06",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
    "cn": "748634",
    "nombre": "PIRFENIDONA DR. REDDYS 801 MG COMPRIMIDOS RECUBIERTOS CON PELICULA EFG, 84 comprimidos (PVC/Al)",
    "tipoProblemaSuministro": 5,
@@ -7620,9 +7497,9 @@
    "nombre": "APREGIA 75 mg CAPSULAS DURAS EFG 56 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2025-06-01",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "682432",
@@ -8034,9 +7911,9 @@
    "nombre": "PSICOTRIC RETARD 600 MG COMPRIMIDOS DE LIBERACION PROLONGADA, 30 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2025-01-08",
+   "ffin": "2027-07-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "678503",
@@ -8061,54 +7938,54 @@
    "nombre": "QUETIAPINA QUALIGEN FARMA 200 MG COMPRIMIDOS DE LIBERACION PROLONGA EFG, 60 comprimidos",
    "tipoProblemaSuministro": 5,
    "fini": "2024-12-01",
+   "ffin": "2027-07-30",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
-   "ffin": null
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
   },
   {
    "cn": "730506",
    "nombre": "LENALIDOMIDA KRKA  10 mg CAPSULAS DURAS EFG, 21 capsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2024-11-26",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "730509",
    "nombre": "LENALIDOMIDA KRKA 15 MG CAPSULAS DURAS EFG, 21 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2024-11-26",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "730511",
    "nombre": "LENALIDOMIDA KRKA 20 MG CAPSULAS DURAS EFG, 21 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2024-11-26",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "730513",
    "nombre": "LENALIDOMIDA KRKA 25 MG CAPSULAS DURAS EFG, 21 cápsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2024-11-26",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "730503",
    "nombre": "LENALIDOMIDA KRKA 5 MG CÁPSULAS DURAS EFG, 21 capsulas",
    "tipoProblemaSuministro": 5,
    "fini": "2024-11-26",
-   "ffin": "2026-12-28",
    "activo": true,
-   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
+   "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración.",
+   "ffin": null
   },
   {
    "cn": "656713",
@@ -8453,15 +8330,6 @@
    "ffin": null
   },
   {
-   "cn": "682773",
-   "nombre": "IOMERON 300 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 100 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2023-10-01",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
    "cn": "724969",
    "nombre": "KREON 35.000 U CAPSULAS DURAS GASTRORRESISTENTES, 100 cápsulas",
    "tipoProblemaSuministro": 9,
@@ -8523,24 +8391,6 @@
    "ffin": "2027-06-29",
    "activo": true,
    "observ": "Existe/n otro/s medicamento/s con el mismo principio activo y para la misma vía de administración."
-  },
-  {
-   "cn": "901181",
-   "nombre": "IOMERON 300 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 500 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2023-05-31",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
-  },
-  {
-   "cn": "682765",
-   "nombre": "IOMERON 350 MG IODO/ML SOLUCIÓN INYECTABLE  , 1 frasco de 100 ml",
-   "tipoProblemaSuministro": 9,
-   "fini": "2023-05-31",
-   "ffin": "2026-12-30",
-   "activo": true,
-   "observ": "El titular de autorización de comercialización está realizando una distribución controlada al existir unidades limitadas."
   },
   {
    "cn": "901173",
